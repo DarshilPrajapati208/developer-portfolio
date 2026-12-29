@@ -2,8 +2,8 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Developer%20Portfolio&fontSize=50&fontColor=fff&animation=twinkling&fontAlignY=38&desc=Personal%20Portfolio%20Website%20%E2%80%94%20Built%20with%20HTML%2C%20CSS%20%26%20JavaScript&descAlignY=58&descSize=16" width="100%"/>
 
-[![Live Demo](https://img.shields.io/badge/🌐%20Live%20Demo-Visit%20Website-6E40C9?style=for-the-badge)](https://darshilking208.github.io/developer-portfolio)
-[![GitHub Repo](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github)](https://github.com/Darshilking208/developer-portfolio)
+[![Live Demo](https://img.shields.io/badge/🌐%20Live%20Demo-Visit%20Website-6E40C9?style=for-the-badge)](https://DarshilPrajapati208.github.io/developer-portfolio)
+[![GitHub Repo](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github)](https://github.com/DarshilPrajapati208/developer-portfolio)
 [![License](https://img.shields.io/badge/License-MIT-22c55e?style=for-the-badge)](LICENSE)
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
@@ -19,7 +19,7 @@
 
 <div align="center">
 
-> 🌐 **Live Website:** [darshilking208.github.io/developer-portfolio](https://darshilking208.github.io/developer-portfolio/)
+> 🌐 **Live Website:** [DarshilPrajapati208.github.io/developer-portfolio](https://DarshilPrajapati208.github.io/developer-portfolio/)
 
 <!-- Replace the src below with your actual screenshot once deployed -->
 <p align="center">
@@ -72,7 +72,7 @@ You only need a modern web browser — no installs, no Node.js, no build tools.
 **1. Clone the repository**
 
 ```bash
-git clone https://github.com/Darshilking208/developer-portfolio.git
+git clone https://github.com/DarshilPrajapati208/developer-portfolio.git
 ```
 
 **2. Navigate into the project folder**
@@ -158,7 +158,7 @@ In `index.html`, copy an existing project card block and update the title, descr
 <div class="project-card">
   <h3>Project Name</h3>
   <p>Short description of what the project does.</p>
-  <a href="https://github.com/Darshilking208/project">GitHub</a>
+  <a href="https://github.com/DarshilPrajapati208/project">GitHub</a>
   <a href="https://your-live-demo.com">Live Demo</a>
 </div>
 ```
@@ -182,13 +182,13 @@ Here's what's planned for upcoming versions:
 
 <div align="center">
 
-<img src="https://avatars.githubusercontent.com/Darshilking208" width="100" style="border-radius:50%;" alt="Darshil K. Prajapati"/>
+<img src="https://avatars.githubusercontent.com/DarshilPrajapati208" width="100" style="border-radius:50%;" alt="Darshil K. Prajapati"/>
 
 **Darshil K. Prajapati**
 *IT Student & Web Developer*
 
-[![GitHub](https://img.shields.io/badge/GitHub-Darshilking208-181717?style=for-the-badge&logo=github)](https://github.com/Darshilking208)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-6E40C9?style=for-the-badge&logo=firefox&logoColor=white)](https://darshilking208.github.io/developer-portfolio/)
+[![GitHub](https://img.shields.io/badge/GitHub-DarshilPrajapati208-181717?style=for-the-badge&logo=github)](https://github.com/DarshilPrajapati208)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-6E40C9?style=for-the-badge&logo=firefox&logoColor=white)](https://DarshilPrajapati208.github.io/developer-portfolio/)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:darshillprajapati97@gmail.com)
 
 </div>
@@ -209,6 +209,7 @@ See the [LICENSE](LICENSE) file for full details.
 
 **If this project helped you, please consider giving it a ⭐ — it means a lot!**
 
-*Made with ❤️ by [Darshil K. Prajapati](https://github.com/Darshilking208)*
+*Made with ❤️ by [Darshil K. Prajapati](https://github.com/DarshilPrajapati208
+)*
 
 </div>
